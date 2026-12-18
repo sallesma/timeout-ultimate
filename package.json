@@ -46,7 +46,7 @@
   },
   "private": true,
   "engines": {
-    "node": ">=0.24"
+    "node": ">=0.26"
   },
   "jest": {
     "preset": "jest-expo",
