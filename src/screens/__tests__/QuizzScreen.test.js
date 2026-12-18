@@ -1,5 +1,5 @@
 import React from 'react';
-import { renderAsync, userEvent } from '@testing-library/react-native';
+import { render, userEvent } from '@testing-library/react-native';
 
 import { Levels, Categories } from '../../utils/config';
 
@@ -18,7 +18,7 @@ describe('<QuizzScreen />', () => {
         checkedCategories: [Categories.STATUS],
       },
     };
-    const { toJSON, getByText } = await renderAsync(<QuizzScreen navigation={navigation} route={route} />);
+    const { toJSON, getByText } = await render(<QuizzScreen navigation={navigation} route={route} />);
 
     expect(toJSON()).toMatchSnapshot();
 
@@ -42,7 +42,7 @@ describe('<QuizzScreen />', () => {
         checkedCategories: [Categories.INDOOR],
       },
     };
-    const { toJSON, getByText } = await renderAsync(<QuizzScreen navigation={navigation} route={route} />);
+    const { toJSON, getByText } = await render(<QuizzScreen navigation={navigation} route={route} />);
 
     expect(toJSON()).toMatchSnapshot();
   });

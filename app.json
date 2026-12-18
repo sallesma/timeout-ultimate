@@ -5,11 +5,6 @@
     "version": "9.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#2a9d9d"
-    },
     "updates": {
       "fallbackToCacheTimeout": 0,
       "url": "https://u.expo.dev/bdbe4131-12df-4e7c-973f-04f055b870df"
@@ -49,7 +44,9 @@
           "imageWidth": 200
         }
       ],
-      "expo-mail-composer"
+      "expo-mail-composer",
+      "expo-status-bar",
+      "expo-font"
     ],
     "runtimeVersion": {
       "policy": "sdkVersion"

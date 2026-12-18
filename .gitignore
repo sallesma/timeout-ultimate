@@ -29,3 +29,8 @@ junit.xml
 .yarn/unplugged/
 .yarn/patches/
 .yarn/install-state.gz
+
+# Agents
+.vibe
+.agents
+skills-lock.json
